@@ -1,0 +1,1 @@
+"""The Snake-Game-AI package provides a classic snake game implementation powered by Pygame, featuring an AI-driven gameplay experience. This package contains the app module, which is responsible for rendering and managing the game environment, allowing users to interact with the AI-controlled snake."""
